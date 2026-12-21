@@ -46,5 +46,9 @@
   {
     "version": "7.2.1",
     "srcHash": "sha256-2Zl+f80EDv8rQI7hSwFsRlxa404R+qUOApUjJ1iFoTQ="
+  },
+  {
+    "version": "7.3.0",
+    "srcHash": "sha256-Uq4OuWDTwT/fsfxtd/wXe798jlN4jeXqD/QhZQ7f4ug="
   }
 ]
